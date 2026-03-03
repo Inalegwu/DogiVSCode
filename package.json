@@ -1,0 +1,26 @@
+{
+  "name": "dogi-vscode",
+  "displayName": "dogi-vscode",
+  "description": "port of dogi zed for vscode",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dogi Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dogi-dark.json"
+      },
+       {
+        "label": "Dogi Light",
+        "uiTheme": "vs",
+        "path": "./themes/dogi-light.json"
+      }
+    ]
+  }
+}
